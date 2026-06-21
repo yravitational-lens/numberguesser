@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>猜数字对战</title>
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <h1>🎮 猜数字对战</h1>
+    
+    <!-- 设置阶段 -->
+    <div id="setupPhase">
+        <p id="setupText">玩家 1：请点击棋盘设置你的秘密数字（1-100）</p>
+        <div id="setupBoard" class="single-board"></div>
+    </div>
+    
+    <!-- 对战阶段 -->
+    <div id="gamePhase" style="display:none;">
+        <div class="boards-container">
+            <div class="player-section">
+                <h3>玩家 1 的棋盘</h3>
+                <p class="player-hint" id="hint1">猜玩家 2 的数字</p>
+                <div id="board1" class="board"></div>
+                <p id="status1"></p>
+            </div>
+            
+            <div class="vs">VS</div>
+            
+            <div class="player-section">
+                <h3>玩家 2 的棋盘</h3>
+                <p class="player-hint" id="hint2">猜玩家 1 的数字</p>
+                <div id="board2" class="board"></div>
+                <p id="status2"></p>
+            </div>
+        </div>
+        
+        <p id="turnIndicator"></p>
+    </div>
+    
+    <p id="gameMessage"></p>
+    <button id="restartBtn" style="display:none;">再来一局</button>
+    
+    <div id="version">v0.00.13</div>
+
+    <script src="script.js?v=2"></script>
+</body>
+</html>
